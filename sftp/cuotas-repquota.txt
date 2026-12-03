@@ -1,0 +1,22 @@
+*** Report for user quotas on device /dev/mapper/ubuntu--vg-ubuntu--lv
+Block grace time: 7days; Inode grace time: 7days
+                        Space limits                File limits
+User            used    soft    hard  grace    used  soft  hard  grace
+----------------------------------------------------------------------
+root      --   3470M      0K      0K           152k     0     0       
+man       --   1716K      0K      0K             81     0     0       
+www-data  --      4K      0K      0K              1     0     0       
+_apt      --    996K      0K      0K              7     0     0       
+systemd-network --     16K      0K      0K              4     0     0       
+_chrony   --     16K      0K      0K              4     0     0       
+pollinate --      4K      0K      0K              2     0     0       
+syslog    --   1252K      0K      0K              5     0     0       
+uuidd     --      8K      0K      0K              2     0     0       
+tss       --     12K      0K      0K              3     0     0       
+landscape --      8K      0K      0K              3     0     0       
+fwupd-refresh --      4K      0K      0K              1     0     0       
+javi      --    556K      0K      0K            145     0     0       
+dev-a     --     16K  40960K  51200K              4     0     0       
+dev-b     --      8K  40960K  51200K              2     0     0       
+
+
